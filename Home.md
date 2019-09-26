@@ -21,5 +21,5 @@ IA must do most of the work!!
 Thieves are kept in a room till police arrives and take them
 
 Day/night
-At day IA will manage the shop as you expect, you can buy employees, security guards and stock, all of them arrive some days later.
+At day IA will manage the shop as you expect, you can buy employees, security guards and stock, all of them arrive some days later. Clients may want some pieces out of stock, that's your problem!
 At night IA will refill the stock of the showing window, you must have enough employees to make this process secure and viable!
